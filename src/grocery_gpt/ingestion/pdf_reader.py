@@ -11,7 +11,7 @@ def _validate_pdf_path(pdf_path: str | Path) -> Path:
         raise FileNotFoundError(f'File does not exist: {path}')
     if not path.is_file():
         raise ValueError(f'Path is not a file: {path}')
-    if path.suffix.lower() != '. pdf':
+    if path.suffix.lower() != '.pdf':
         raise ValueError(f'File is not a pdf: {path}')
 
     return path
