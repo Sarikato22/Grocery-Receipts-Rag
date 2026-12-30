@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private receipts and generated data
+data/raw/receipts/**/*.pdf
+data/processed/**
+data/database/**
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
